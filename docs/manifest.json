@@ -515,9 +515,9 @@
     },
     {
       "id": "cloth-config",
-      "filename": "cloth-config-21.11.153-fabric.jar",
+      "filename": "cloth-config-21.11.169-fabric.jar",
       "name": "Cloth Config API",
-      "version": "21.11.153",
+      "version": "21.11.169",
       "icon_url": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
       "category": "前置套件",
       "summary": "多數模組設定介面仰賴的前置函式庫。",
@@ -525,22 +525,22 @@
       "performance_impact": "",
       "hidden": true,
       "note": "",
-      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/xuX40TN5/cloth-config-21.11.153-fabric.jar",
-      "sha512": "8f455489d4b71069e998568cf4e1450116f4360a4eb481cd89117f629c6883164886cf63ca08ac4fc929dd13d1112152755a6216d4a1498ee6406ef102093e51",
-      "sha1": "4c224606a963bce223db5b27edb4959ecf40d4ee",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/H5PKdRcX/cloth-config-21.11.169-fabric.jar",
+      "sha512": "c3be6c1c8a94c69a888b5694e88dfece1e4512944bc32b7ca03f9ff0dbff056c52794598348b661064e68443e973647db76536431c11322a9d66875105ae4d0d",
+      "sha1": "306a8264fc7c76881689f112134676177d7d7a57",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/xuX40TN5/cloth-config-21.11.153-fabric.jar",
-          "sha512": "8f455489d4b71069e998568cf4e1450116f4360a4eb481cd89117f629c6883164886cf63ca08ac4fc929dd13d1112152755a6216d4a1498ee6406ef102093e51",
-          "sha1": "4c224606a963bce223db5b27edb4959ecf40d4ee"
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/H5PKdRcX/cloth-config-21.11.169-fabric.jar",
+          "sha512": "c3be6c1c8a94c69a888b5694e88dfece1e4512944bc32b7ca03f9ff0dbff056c52794598348b661064e68443e973647db76536431c11322a9d66875105ae4d0d",
+          "sha1": "306a8264fc7c76881689f112134676177d7d7a57"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/7361/438/cloth-config-21.11.153-fabric.jar",
-          "sha512": "8f455489d4b71069e998568cf4e1450116f4360a4eb481cd89117f629c6883164886cf63ca08ac4fc929dd13d1112152755a6216d4a1498ee6406ef102093e51",
-          "sha1": "4c224606a963bce223db5b27edb4959ecf40d4ee"
+          "url": "https://edge.forgecdn.net/files/10271/444/cloth-config-21.11.169-fabric.jar",
+          "sha512": "c3be6c1c8a94c69a888b5694e88dfece1e4512944bc32b7ca03f9ff0dbff056c52794598348b661064e68443e973647db76536431c11322a9d66875105ae4d0d",
+          "sha1": "306a8264fc7c76881689f112134676177d7d7a57"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/cloth-config"
@@ -701,9 +701,9 @@
     },
     {
       "id": "immediatelyfast",
-      "filename": "ImmediatelyFast-Fabric-1.14.3+1.21.11.jar",
+      "filename": "ImmediatelyFast-Fabric-1.14.4+1.21.11.jar",
       "name": "ImmediatelyFast",
-      "version": "1.14.3+1.21.11",
+      "version": "1.14.4+1.21.11",
       "icon_url": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp",
       "category": "核心必裝",
       "summary": "最佳化介面、文字、實體與方塊實體渲染效率。",
@@ -711,22 +711,22 @@
       "performance_impact": "",
       "hidden": false,
       "note": "",
-      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/4EwhsTu7/ImmediatelyFast-Fabric-1.14.3%2B1.21.11.jar",
-      "sha512": "2564cb28259352c3aa5759aceca62667de08a7860a40910dad40a043af851a074b2d75cef50b9fa6f1971febb3a5ecebe4067cbd4b60e63ef711b85f4bc21407",
-      "sha1": "43e451464f979bdf9ff4ac288b358a2f91b79ed8",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/H6kGSQ5g/ImmediatelyFast-Fabric-1.14.4%2B1.21.11.jar",
+      "sha512": "d8e22ec825a94e10aed6d2b3da258eed2517b86f67c8ef1f5a8cb014ca96227c6d52223c33e39dafefc0ecd3223d87fd13348a9ea8286c1271d3de952586cf27",
+      "sha1": "f8b73455a14b575fb6627076a4a422140844895e",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/4EwhsTu7/ImmediatelyFast-Fabric-1.14.3%2B1.21.11.jar",
-          "sha512": "2564cb28259352c3aa5759aceca62667de08a7860a40910dad40a043af851a074b2d75cef50b9fa6f1971febb3a5ecebe4067cbd4b60e63ef711b85f4bc21407",
-          "sha1": "43e451464f979bdf9ff4ac288b358a2f91b79ed8"
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/H6kGSQ5g/ImmediatelyFast-Fabric-1.14.4%2B1.21.11.jar",
+          "sha512": "d8e22ec825a94e10aed6d2b3da258eed2517b86f67c8ef1f5a8cb014ca96227c6d52223c33e39dafefc0ecd3223d87fd13348a9ea8286c1271d3de952586cf27",
+          "sha1": "f8b73455a14b575fb6627076a4a422140844895e"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/8348/684/ImmediatelyFast-Fabric-1.14.3%2b1.21.11.jar",
-          "sha512": "2564cb28259352c3aa5759aceca62667de08a7860a40910dad40a043af851a074b2d75cef50b9fa6f1971febb3a5ecebe4067cbd4b60e63ef711b85f4bc21407",
-          "sha1": "43e451464f979bdf9ff4ac288b358a2f91b79ed8"
+          "url": "https://edge.forgecdn.net/files/10309/689/ImmediatelyFast-Fabric-1.14.4-1.21.11.jar",
+          "sha512": "d8e22ec825a94e10aed6d2b3da258eed2517b86f67c8ef1f5a8cb014ca96227c6d52223c33e39dafefc0ecd3223d87fd13348a9ea8286c1271d3de952586cf27",
+          "sha1": "f8b73455a14b575fb6627076a4a422140844895e"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/immediatelyfast"
@@ -1291,9 +1291,9 @@
     },
     {
       "id": "wynntils",
-      "filename": "wynntils-4.2.21-fabric+MC-1.21.11.jar",
+      "filename": "wynntils-4.2.23-fabric+MC-1.21.11.jar",
       "name": "Wynntils",
-      "version": "4.2.21",
+      "version": "4.2.23",
       "icon_url": "https://cdn.modrinth.com/data/dU5Gb9Ab/119292d11c610552b2167d2ceda5755de89cdde6_96.webp",
       "category": "核心必裝",
       "summary": "Wynncraft 核心輔助模組（地圖、任務、裝備資訊等）。",
@@ -1301,22 +1301,22 @@
       "performance_impact": "",
       "hidden": false,
       "note": "",
-      "url": "https://cdn.modrinth.com/data/dU5Gb9Ab/versions/QBMGayfO/wynntils-4.2.21-fabric%2BMC-1.21.11.jar",
-      "sha512": "15f62f679f0cd8b3488ecbe2def10079880971ac1b5ee9ba7c903f9c23ed1048ccfb1a00c065fb764f8ec06569bdffb89b2814518d87e9f13cc439ddbd540a7d",
-      "sha1": "040fa925805c1dd18135dcbc7f52ea2fd42da611",
+      "url": "https://cdn.modrinth.com/data/dU5Gb9Ab/versions/k8h2D9d4/wynntils-4.2.23-fabric%2BMC-1.21.11.jar",
+      "sha512": "238a55a8ce07e8a4e040a981b1ca1e6b0793af0b275006c3dac539303ee3cffe3b55c4bd1b46b7ad48e4c39a55c783de0196f9f9a243bbf6af4814141d7db7af",
+      "sha1": "530c5372092aba4be3ed212554562a66ae003902",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/dU5Gb9Ab/versions/QBMGayfO/wynntils-4.2.21-fabric%2BMC-1.21.11.jar",
-          "sha512": "15f62f679f0cd8b3488ecbe2def10079880971ac1b5ee9ba7c903f9c23ed1048ccfb1a00c065fb764f8ec06569bdffb89b2814518d87e9f13cc439ddbd540a7d",
-          "sha1": "040fa925805c1dd18135dcbc7f52ea2fd42da611"
+          "url": "https://cdn.modrinth.com/data/dU5Gb9Ab/versions/k8h2D9d4/wynntils-4.2.23-fabric%2BMC-1.21.11.jar",
+          "sha512": "238a55a8ce07e8a4e040a981b1ca1e6b0793af0b275006c3dac539303ee3cffe3b55c4bd1b46b7ad48e4c39a55c783de0196f9f9a243bbf6af4814141d7db7af",
+          "sha1": "530c5372092aba4be3ed212554562a66ae003902"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/10223/511/wynntils-4.2.21-fabric-MC-1.21.11.jar",
-          "sha512": "15f62f679f0cd8b3488ecbe2def10079880971ac1b5ee9ba7c903f9c23ed1048ccfb1a00c065fb764f8ec06569bdffb89b2814518d87e9f13cc439ddbd540a7d",
-          "sha1": "040fa925805c1dd18135dcbc7f52ea2fd42da611"
+          "url": "https://edge.forgecdn.net/files/10499/868/wynntils-4.2.23-fabric-MC-1.21.11.jar",
+          "sha512": "238a55a8ce07e8a4e040a981b1ca1e6b0793af0b275006c3dac539303ee3cffe3b55c4bd1b46b7ad48e4c39a55c783de0196f9f9a243bbf6af4814141d7db7af",
+          "sha1": "530c5372092aba4be3ed212554562a66ae003902"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/wynntils"
@@ -1912,7 +1912,7 @@
     {
       "id": "cwb",
       "name": "Cubes Without Borders",
-      "version": "5.0.0+1.21.11.fabric",
+      "version": "5.0.1+1.21.11.fabric",
       "icon_url": "https://cdn.modrinth.com/data/ETlrkaYF/6c1711b4b788b5f25cc1e99ed8805aea94d9e167_96.webp",
       "category": "實用工具",
       "summary": "支援無邊框全螢幕視窗模式遊玩 Minecraft。",
@@ -1927,23 +1927,23 @@
       "requires": [],
       "conflicts_with": [],
       "note": "",
-      "filename": "cwb-5.0.0+1.21.11.fabric.jar",
-      "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/AUqG5Vea/cwb-5.0.0%2B1.21.11.fabric.jar",
-      "sha512": "c01ee1b7682862968a6e075e6858828876ffa1566243cfbf1838bf0d7d2b5b9468f93a26f1d4fb1335b9cac7ddece50257f823764cb1e13461f33790e9c424f8",
-      "sha1": "3097e866abb675d73d9ec3b00f43078d6e8ae831",
+      "filename": "cwb-5.0.1+1.21.11.fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/HocmnKcZ/cwb-5.0.1%2B1.21.11.fabric.jar",
+      "sha512": "84baeb6c7476257fe1c89eb0d544251b0027fc453c8b14d1ba58f824c185d2d31a9b7daa53357f332b98309bc1bf011a2cc1ecfdf9241266d50612be5d326e56",
+      "sha1": "381ebc895d8623f5dfebe3b40c772cc9d1fc76d0",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/AUqG5Vea/cwb-5.0.0%2B1.21.11.fabric.jar",
-          "sha512": "c01ee1b7682862968a6e075e6858828876ffa1566243cfbf1838bf0d7d2b5b9468f93a26f1d4fb1335b9cac7ddece50257f823764cb1e13461f33790e9c424f8",
-          "sha1": "3097e866abb675d73d9ec3b00f43078d6e8ae831"
+          "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/HocmnKcZ/cwb-5.0.1%2B1.21.11.fabric.jar",
+          "sha512": "84baeb6c7476257fe1c89eb0d544251b0027fc453c8b14d1ba58f824c185d2d31a9b7daa53357f332b98309bc1bf011a2cc1ecfdf9241266d50612be5d326e56",
+          "sha1": "381ebc895d8623f5dfebe3b40c772cc9d1fc76d0"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/9309/24/cwb-5.0.0%2b1.21.11.fabric.jar",
-          "sha512": "c01ee1b7682862968a6e075e6858828876ffa1566243cfbf1838bf0d7d2b5b9468f93a26f1d4fb1335b9cac7ddece50257f823764cb1e13461f33790e9c424f8",
-          "sha1": "3097e866abb675d73d9ec3b00f43078d6e8ae831"
+          "url": "https://edge.forgecdn.net/files/10403/608/cwb-5.0.1-1.21.11.fabric.jar",
+          "sha512": "84baeb6c7476257fe1c89eb0d544251b0027fc453c8b14d1ba58f824c185d2d31a9b7daa53357f332b98309bc1bf011a2cc1ecfdf9241266d50612be5d326e56",
+          "sha1": "381ebc895d8623f5dfebe3b40c772cc9d1fc76d0"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/cubes-without-borders"
@@ -2029,7 +2029,7 @@
     {
       "id": "entity_texture_features",
       "name": "[ETF] Entity Texture Features",
-      "version": "7.2.9",
+      "version": "7.2.11",
       "icon_url": "https://cdn.modrinth.com/data/BVzZfTc1/af683d206d50b05258d865b0d6e4aa2f2cee12f2_96.webp",
       "category": "畫面與氛圍",
       "summary": "為實體材質提供發光、隨機與自訂貼圖等資源包功能。",
@@ -2044,23 +2044,23 @@
       "requires": [],
       "conflicts_with": [],
       "note": "",
-      "filename": "entity_texture_features-7.2.9-1.21.11-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/H0iZ5f6d/entity_texture_features-7.2.9-1.21.11-fabric.jar",
-      "sha512": "8e155d9cda84024005f4474838272e3b82b2dc00960d92ed611bffa87188d6dcc934bdb0a8176d1f644da330343922a0facde7760faa4304b829e4aa66c11ef8",
-      "sha1": "3fe2d9e50016bc88b75bc955043e2ef86f835a69",
+      "filename": "entity_texture_features-7.2.11-1.21.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/DnMtulv7/entity_texture_features-7.2.11-1.21.11-fabric.jar",
+      "sha512": "375f3d21869bd755484168df6f6b34104289bc4cb7a445a0ec3861323ddd3cc594a282f8f1803790cc00147e0efaab040bf52a9cfd9ee57417dcd71fb6def4e9",
+      "sha1": "ba7af2de4ad7655f599068f58b64f982c8913642",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/H0iZ5f6d/entity_texture_features-7.2.9-1.21.11-fabric.jar",
-          "sha512": "8e155d9cda84024005f4474838272e3b82b2dc00960d92ed611bffa87188d6dcc934bdb0a8176d1f644da330343922a0facde7760faa4304b829e4aa66c11ef8",
-          "sha1": "3fe2d9e50016bc88b75bc955043e2ef86f835a69"
+          "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/DnMtulv7/entity_texture_features-7.2.11-1.21.11-fabric.jar",
+          "sha512": "375f3d21869bd755484168df6f6b34104289bc4cb7a445a0ec3861323ddd3cc594a282f8f1803790cc00147e0efaab040bf52a9cfd9ee57417dcd71fb6def4e9",
+          "sha1": "ba7af2de4ad7655f599068f58b64f982c8913642"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/10151/964/entity_texture_features-7.2.9-1.21.11-fabric.jar",
-          "sha512": "8e155d9cda84024005f4474838272e3b82b2dc00960d92ed611bffa87188d6dcc934bdb0a8176d1f644da330343922a0facde7760faa4304b829e4aa66c11ef8",
-          "sha1": "3fe2d9e50016bc88b75bc955043e2ef86f835a69"
+          "url": "https://edge.forgecdn.net/files/10460/478/entity_texture_features-7.2.11-1.21.11-fabric.jar",
+          "sha512": "375f3d21869bd755484168df6f6b34104289bc4cb7a445a0ec3861323ddd3cc594a282f8f1803790cc00147e0efaab040bf52a9cfd9ee57417dcd71fb6def4e9",
+          "sha1": "ba7af2de4ad7655f599068f58b64f982c8913642"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/entitytexturefeatures"
@@ -2068,7 +2068,7 @@
     {
       "id": "euphoria_patcher",
       "name": "Euphoria Patcher",
-      "version": "1.11.7-r5.10.1-fabric",
+      "version": "1.11.8-r5.10.1-fabric",
       "icon_url": "https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png",
       "category": "光影與遠景",
       "summary": "為 Complementary 等光影提供額外視覺擴充修補。",
@@ -2085,23 +2085,23 @@
       ],
       "conflicts_with": [],
       "note": "",
-      "filename": "EuphoriaPatcher-1.11.7-r5.10.1-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/RLCsf0fB/EuphoriaPatcher-1.11.7-r5.10.1-fabric.jar",
-      "sha512": "a7b13a640d19082bc3684e562ce519a2ce9a84e6b67668c775f0aefd77fb0ff049bdd48a6cfea7277a7bc6e7ef4cd7e949fc029a77cdf65ce7532eaad786d8bb",
-      "sha1": "c30d00421e6e2111c9339fa79a1bf7dbcc5bf510",
+      "filename": "EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/EvJ02zHJ/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
+      "sha512": "8a1d32b6316a19433252bbe28881b66904a12c25fa11663ef44c4136fdfbd06f899de8a06a4931ca1711f43a7c89c1011cd5c5ec2c9a1b640f49e964aa3d7ada",
+      "sha1": "91d60ded7697eff982fc1b9e7d8e4e6333fafc95",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/RLCsf0fB/EuphoriaPatcher-1.11.7-r5.10.1-fabric.jar",
-          "sha512": "a7b13a640d19082bc3684e562ce519a2ce9a84e6b67668c775f0aefd77fb0ff049bdd48a6cfea7277a7bc6e7ef4cd7e949fc029a77cdf65ce7532eaad786d8bb",
-          "sha1": "c30d00421e6e2111c9339fa79a1bf7dbcc5bf510"
+          "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/EvJ02zHJ/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
+          "sha512": "8a1d32b6316a19433252bbe28881b66904a12c25fa11663ef44c4136fdfbd06f899de8a06a4931ca1711f43a7c89c1011cd5c5ec2c9a1b640f49e964aa3d7ada",
+          "sha1": "91d60ded7697eff982fc1b9e7d8e4e6333fafc95"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/10204/699/EuphoriaPatcher-1.11.7-r5.10.1-fabric.jar",
-          "sha512": "a7b13a640d19082bc3684e562ce519a2ce9a84e6b67668c775f0aefd77fb0ff049bdd48a6cfea7277a7bc6e7ef4cd7e949fc029a77cdf65ce7532eaad786d8bb",
-          "sha1": "c30d00421e6e2111c9339fa79a1bf7dbcc5bf510"
+          "url": "https://edge.forgecdn.net/files/10505/940/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
+          "sha512": "8a1d32b6316a19433252bbe28881b66904a12c25fa11663ef44c4136fdfbd06f899de8a06a4931ca1711f43a7c89c1011cd5c5ec2c9a1b640f49e964aa3d7ada",
+          "sha1": "91d60ded7697eff982fc1b9e7d8e4e6333fafc95"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/euphoria-patches"
@@ -2375,7 +2375,7 @@
     {
       "id": "midnightlib",
       "name": "MidnightLib",
-      "version": "1.10.0",
+      "version": "1.10.1",
       "icon_url": "https://cdn.modrinth.com/data/codAaoxh/76ce92742fea39dadbf9a68a389b4690f10ebd52_96.webp",
       "category": "前置套件",
       "summary": "輕量模組設定介面與共用工具前置庫。",
@@ -2387,23 +2387,23 @@
       "requires": [],
       "conflicts_with": [],
       "note": "",
-      "filename": "midnightlib-fabric-1.10.0+1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/codAaoxh/versions/kKsXUOXh/midnightlib-fabric-1.10.0%2B1.21.11.jar",
-      "sha512": "3dfe09d3db18650514422cd70afed14ae97207e37ea9e82a61d6b12ed9fc2c4eeebc0aef010b9dd4b42e4941a71fc2c18a2f3e7fdc6113b3881ad6534762df4f",
-      "sha1": "9d4ea7bb3432d8e1021f49daa408a37e04c76587",
+      "filename": "midnightlib-fabric-1.10.1+1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/codAaoxh/versions/haUFhRWi/midnightlib-fabric-1.10.1%2B1.21.11.jar",
+      "sha512": "144ca2be73ade29301a077349c6290070c31dbbdf91af66653fa83b8ffc268d948e5fdb42c68fb4aa3ecdaa4294d7c0cbabcb30d44b482573f93b0f076a2a611",
+      "sha1": "3b1e437e10140f8b063411504e9c466f51e3a5a4",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/codAaoxh/versions/kKsXUOXh/midnightlib-fabric-1.10.0%2B1.21.11.jar",
-          "sha512": "3dfe09d3db18650514422cd70afed14ae97207e37ea9e82a61d6b12ed9fc2c4eeebc0aef010b9dd4b42e4941a71fc2c18a2f3e7fdc6113b3881ad6534762df4f",
-          "sha1": "9d4ea7bb3432d8e1021f49daa408a37e04c76587"
+          "url": "https://cdn.modrinth.com/data/codAaoxh/versions/haUFhRWi/midnightlib-fabric-1.10.1%2B1.21.11.jar",
+          "sha512": "144ca2be73ade29301a077349c6290070c31dbbdf91af66653fa83b8ffc268d948e5fdb42c68fb4aa3ecdaa4294d7c0cbabcb30d44b482573f93b0f076a2a611",
+          "sha1": "3b1e437e10140f8b063411504e9c466f51e3a5a4"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/9184/496/midnightlib-fabric-1.10.0%2b1.21.11.jar",
-          "sha512": "3dfe09d3db18650514422cd70afed14ae97207e37ea9e82a61d6b12ed9fc2c4eeebc0aef010b9dd4b42e4941a71fc2c18a2f3e7fdc6113b3881ad6534762df4f",
-          "sha1": "9d4ea7bb3432d8e1021f49daa408a37e04c76587"
+          "url": "https://edge.forgecdn.net/files/10302/773/midnightlib-fabric-1.10.1-1.21.11.jar",
+          "sha512": "144ca2be73ade29301a077349c6290070c31dbbdf91af66653fa83b8ffc268d948e5fdb42c68fb4aa3ecdaa4294d7c0cbabcb30d44b482573f93b0f076a2a611",
+          "sha1": "3b1e437e10140f8b063411504e9c466f51e3a5a4"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/midnightlib"
@@ -2447,7 +2447,7 @@
     {
       "id": "nondirectionaldamagetiltfix",
       "name": "Nondirectional Damage Tilt Fix",
-      "version": "3.0.0",
+      "version": "0.4.0",
       "icon_url": "https://cdn.modrinth.com/data/v2jWULk9/9bf7d789cda3db5e4440a8a4d05655df0ac3a299_96.webp",
       "category": "視角與動作",
       "summary": "修復間接傷害時的鏡頭傾斜方向異常（MC-259212）。",
@@ -2462,23 +2462,23 @@
       "requires": [],
       "conflicts_with": [],
       "note": "",
-      "filename": "nondirectionaldamagetiltfix-3.0.0+fabric.jar",
-      "url": "https://cdn.modrinth.com/data/v2jWULk9/versions/PzyET7vo/nondirectionaldamagetiltfix-3.0.0%2Bfabric.jar",
-      "sha512": "2796c660b81d320ba93d9810dd0c4c8a33b3265b003f73e655f7f0302ac13b2adf0a4e6ce57c830757c619971c29d0afc3b14b90abcac7a634553864f912db0b",
-      "sha1": "6bd7d86d3cad74d4ff6e18c58266ac450af5e956",
+      "filename": "nondirectionaldamagetiltfix-0.4.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/v2jWULk9/versions/seP2nQtp/nondirectionaldamagetiltfix-0.4.0-fabric.jar",
+      "sha512": "bb8d6e4a0a615f8c7a62ced8fb74ae130d316456cb2f74256bff1b9affb3baf7ae8169be977aa3b6c243b0ed98157f510271864a5e5506c6e5cfada9b02d729c",
+      "sha1": "96a65b4ba1c9479838f6a15130fd2a17848e7d12",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/v2jWULk9/versions/PzyET7vo/nondirectionaldamagetiltfix-3.0.0%2Bfabric.jar",
-          "sha512": "2796c660b81d320ba93d9810dd0c4c8a33b3265b003f73e655f7f0302ac13b2adf0a4e6ce57c830757c619971c29d0afc3b14b90abcac7a634553864f912db0b",
-          "sha1": "6bd7d86d3cad74d4ff6e18c58266ac450af5e956"
+          "url": "https://cdn.modrinth.com/data/v2jWULk9/versions/seP2nQtp/nondirectionaldamagetiltfix-0.4.0-fabric.jar",
+          "sha512": "bb8d6e4a0a615f8c7a62ced8fb74ae130d316456cb2f74256bff1b9affb3baf7ae8169be977aa3b6c243b0ed98157f510271864a5e5506c6e5cfada9b02d729c",
+          "sha1": "96a65b4ba1c9479838f6a15130fd2a17848e7d12"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/8543/907/nondirectionaldamagetiltfix-3.0.0%2bfabric.jar",
-          "sha512": "2796c660b81d320ba93d9810dd0c4c8a33b3265b003f73e655f7f0302ac13b2adf0a4e6ce57c830757c619971c29d0afc3b14b90abcac7a634553864f912db0b",
-          "sha1": "6bd7d86d3cad74d4ff6e18c58266ac450af5e956"
+          "url": "https://edge.forgecdn.net/files/10295/588/nondirectionaldamagetiltfix-0.4.0-fabric.jar",
+          "sha512": "bb8d6e4a0a615f8c7a62ced8fb74ae130d316456cb2f74256bff1b9affb3baf7ae8169be977aa3b6c243b0ed98157f510271864a5e5506c6e5cfada9b02d729c",
+          "sha1": "96a65b4ba1c9479838f6a15130fd2a17848e7d12"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/nondirectionaldamagetiltfix"
@@ -2559,7 +2559,7 @@
     {
       "id": "particlerain",
       "name": "Particle Rain",
-      "version": "4.0.4",
+      "version": "4.0.5",
       "icon_url": "https://cdn.modrinth.com/data/nrikgvxm/e637304d1bec07c39e833d810aa4bdbb9703bf95_96.webp",
       "category": "畫面與氛圍",
       "summary": "將原版雨雪替換為更自然的粒子雨雪與水花。",
@@ -2573,23 +2573,23 @@
       "requires": [],
       "conflicts_with": [],
       "note": "",
-      "filename": "particlerain-4.0.4+1.21.11-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/vH32Nh26/particlerain-4.0.4%2B1.21.11-fabric.jar",
-      "sha512": "f619f64f9f35179f08816070c6b80ce30dc8bd8d7c68dd3aa2bfe872bef4743c4f6d510d59c1df2c70f3289cf396658d76307f23a030889cac1bcb55641911e8",
-      "sha1": "8fe97db93840021c411883dfd2cf6d2f0f774561",
+      "filename": "particlerain-4.0.5+1.21.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/UZRblSoq/particlerain-4.0.5%2B1.21.11-fabric.jar",
+      "sha512": "bdfb63c07db6fd22cbae955e638a2089df84e9801c37b3ca192fa413aba18ec0f68279431c99ba161c302cd65d641e558ad5118613c61942b7a4ac041687bc0a",
+      "sha1": "34fe68c2ac3dac919036dd2e7070b32f83e5b87f",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/vH32Nh26/particlerain-4.0.4%2B1.21.11-fabric.jar",
-          "sha512": "f619f64f9f35179f08816070c6b80ce30dc8bd8d7c68dd3aa2bfe872bef4743c4f6d510d59c1df2c70f3289cf396658d76307f23a030889cac1bcb55641911e8",
-          "sha1": "8fe97db93840021c411883dfd2cf6d2f0f774561"
+          "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/UZRblSoq/particlerain-4.0.5%2B1.21.11-fabric.jar",
+          "sha512": "bdfb63c07db6fd22cbae955e638a2089df84e9801c37b3ca192fa413aba18ec0f68279431c99ba161c302cd65d641e558ad5118613c61942b7a4ac041687bc0a",
+          "sha1": "34fe68c2ac3dac919036dd2e7070b32f83e5b87f"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/9707/334/particlerain-4.0.4-1.21.11-fabric.jar",
-          "sha512": "f619f64f9f35179f08816070c6b80ce30dc8bd8d7c68dd3aa2bfe872bef4743c4f6d510d59c1df2c70f3289cf396658d76307f23a030889cac1bcb55641911e8",
-          "sha1": "8fe97db93840021c411883dfd2cf6d2f0f774561"
+          "url": "https://edge.forgecdn.net/files/10314/706/particlerain-4.0.5-1.21.11-fabric.jar",
+          "sha512": "bdfb63c07db6fd22cbae955e638a2089df84e9801c37b3ca192fa413aba18ec0f68279431c99ba161c302cd65d641e558ad5118613c61942b7a4ac041687bc0a",
+          "sha1": "34fe68c2ac3dac919036dd2e7070b32f83e5b87f"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/particle-rain"
@@ -2778,7 +2778,7 @@
     {
       "id": "shouldersurfing",
       "name": "Shoulder Surfing Reloaded",
-      "version": "5.3.1",
+      "version": "5.4.1",
       "icon_url": "https://cdn.modrinth.com/data/kepjj2sy/4e83375b655b3a9f0e981bd747b095a4009df4e9_96.webp",
       "category": "視角與動作",
       "summary": "提供第三人稱越肩視角，更有動作 RPG 感。",
@@ -2795,23 +2795,23 @@
       ],
       "conflicts_with": [],
       "note": "",
-      "filename": "ShoulderSurfing-Fabric-1.21.11-5.3.1.jar",
-      "url": "https://cdn.modrinth.com/data/kepjj2sy/versions/82otSLbE/ShoulderSurfing-Fabric-1.21.11-5.3.1.jar",
-      "sha512": "43073ddc1c14408a7447a8e1e737bd5532caf1c60cc2d02f12b520712d00d866cfae975b7e3c099709220cf6db8a9c702d40224554d620477ed32049dee079ee",
-      "sha1": "430f72211dd5e5be2e870c3520fe59d256c7a7b9",
+      "filename": "ShoulderSurfing-Fabric-1.21.11-5.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/kepjj2sy/versions/FTYs56mC/ShoulderSurfing-Fabric-1.21.11-5.4.1.jar",
+      "sha512": "36e9f80fd41a403a2dfa8fa2faff5e830bb4abb007e9190f7e4b7df0594e986c426ea713f1a5c30f9cd5a6df1a5ae88fb483ffe7323bdd80ce0efe396745cc6d",
+      "sha1": "c6bae903eb7c83d34f76da7c38000f8ba80b93d4",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/kepjj2sy/versions/82otSLbE/ShoulderSurfing-Fabric-1.21.11-5.3.1.jar",
-          "sha512": "43073ddc1c14408a7447a8e1e737bd5532caf1c60cc2d02f12b520712d00d866cfae975b7e3c099709220cf6db8a9c702d40224554d620477ed32049dee079ee",
-          "sha1": "430f72211dd5e5be2e870c3520fe59d256c7a7b9"
+          "url": "https://cdn.modrinth.com/data/kepjj2sy/versions/FTYs56mC/ShoulderSurfing-Fabric-1.21.11-5.4.1.jar",
+          "sha512": "36e9f80fd41a403a2dfa8fa2faff5e830bb4abb007e9190f7e4b7df0594e986c426ea713f1a5c30f9cd5a6df1a5ae88fb483ffe7323bdd80ce0efe396745cc6d",
+          "sha1": "c6bae903eb7c83d34f76da7c38000f8ba80b93d4"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/9547/338/ShoulderSurfing-Fabric-1.21.11-5.3.1.jar",
-          "sha512": "43073ddc1c14408a7447a8e1e737bd5532caf1c60cc2d02f12b520712d00d866cfae975b7e3c099709220cf6db8a9c702d40224554d620477ed32049dee079ee",
-          "sha1": "430f72211dd5e5be2e870c3520fe59d256c7a7b9"
+          "url": "https://edge.forgecdn.net/files/10420/975/ShoulderSurfing-Fabric-1.21.11-5.4.1.jar",
+          "sha512": "36e9f80fd41a403a2dfa8fa2faff5e830bb4abb007e9190f7e4b7df0594e986c426ea713f1a5c30f9cd5a6df1a5ae88fb483ffe7323bdd80ce0efe396745cc6d",
+          "sha1": "c6bae903eb7c83d34f76da7c38000f8ba80b93d4"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/shoulder-surfing-reloaded"
@@ -2965,7 +2965,7 @@
     {
       "id": "waveycapes",
       "name": "Wavey Capes",
-      "version": "1.11.3",
+      "version": "1.11.4",
       "icon_url": "https://cdn.modrinth.com/data/kYuIpRLv/a51c297bdaf9685a23cc9994372fa8d45852b98b_96.webp",
       "category": "視角與動作",
       "summary": "讓披風隨移動自然飄動，不再像一塊僵硬的木板。",
@@ -2980,17 +2980,17 @@
       "requires": [],
       "conflicts_with": [],
       "note": "",
-      "filename": "waveycapes-fabric-1.11.3-mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/NR0hCf95/waveycapes-fabric-1.11.3-mc1.21.11.jar",
-      "sha512": "0e76d901c4dfe83197f6df7d84c925b9c70e3d64215984a74494af438e6ba67fffbb21cbe299389dfc65a8dba52f01fbef4d98243a4f19f9a698e15dae989ac1",
-      "sha1": "febaa4519888a17462b74fa591ec5dc8b5d6bcf1",
+      "filename": "waveycapes-fabric-1.11.4-mc1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/qCkR6Slj/waveycapes-fabric-1.11.4-mc1.21.11.jar",
+      "sha512": "321dbc6b3df410a61a713435aafbd827440a06dcef39b3cce81be9300647fac66f050bb69649f4de573c433539248b9a8a851bdb86c0a74dd6441bd8a157f903",
+      "sha1": "34c43e69a40f76ffb09ab412f15a892ba394ccae",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/NR0hCf95/waveycapes-fabric-1.11.3-mc1.21.11.jar",
-          "sha512": "0e76d901c4dfe83197f6df7d84c925b9c70e3d64215984a74494af438e6ba67fffbb21cbe299389dfc65a8dba52f01fbef4d98243a4f19f9a698e15dae989ac1",
-          "sha1": "febaa4519888a17462b74fa591ec5dc8b5d6bcf1"
+          "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/qCkR6Slj/waveycapes-fabric-1.11.4-mc1.21.11.jar",
+          "sha512": "321dbc6b3df410a61a713435aafbd827440a06dcef39b3cce81be9300647fac66f050bb69649f4de573c433539248b9a8a851bdb86c0a74dd6441bd8a157f903",
+          "sha1": "34c43e69a40f76ffb09ab412f15a892ba394ccae"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/wavey-capes"
@@ -3241,23 +3241,23 @@
       "requires": [],
       "conflicts_with": [],
       "note": "",
-      "filename": "WynnIris-1.2.2+1.21.11-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/pa6h8e27/versions/guakKXm0/WynnIris-1.2.2%2B1.21.11-fabric.jar",
-      "sha512": "5e4c82c7de82d74f782088ba10a37cf184748e98371cc240eccf55158f19fc3cda246cf8ad580b01451555cd55910159891dcdd2ceb420f61f703ed5cea77e3a",
-      "sha1": "6426f2f368ae451eecfffd7e04a6b680e35b12da",
+      "filename": "WynnIris-1.3.0+1.21.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/pa6h8e27/versions/XgnxdmDY/WynnIris-1.3.0%2B1.21.11-fabric.jar",
+      "sha512": "d7b3547a31b888437964d62d5d22b284579478b5f696e6bd10e600b9841b751acc3f134d64364418f3c5cff27e4e0ca16ecab6a16fa7c91d1e1710e46aa1096f",
+      "sha1": "84f4d00187e32f553f1b8e3f47625f244094ebbf",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/pa6h8e27/versions/guakKXm0/WynnIris-1.2.2%2B1.21.11-fabric.jar",
-          "sha512": "5e4c82c7de82d74f782088ba10a37cf184748e98371cc240eccf55158f19fc3cda246cf8ad580b01451555cd55910159891dcdd2ceb420f61f703ed5cea77e3a",
-          "sha1": "6426f2f368ae451eecfffd7e04a6b680e35b12da"
+          "url": "https://cdn.modrinth.com/data/pa6h8e27/versions/XgnxdmDY/WynnIris-1.3.0%2B1.21.11-fabric.jar",
+          "sha512": "d7b3547a31b888437964d62d5d22b284579478b5f696e6bd10e600b9841b751acc3f134d64364418f3c5cff27e4e0ca16ecab6a16fa7c91d1e1710e46aa1096f",
+          "sha1": "84f4d00187e32f553f1b8e3f47625f244094ebbf"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/9013/616/WynnIris-1.2.2%2b1.21.11-fabric.jar",
-          "sha512": "5e4c82c7de82d74f782088ba10a37cf184748e98371cc240eccf55158f19fc3cda246cf8ad580b01451555cd55910159891dcdd2ceb420f61f703ed5cea77e3a",
-          "sha1": "6426f2f368ae451eecfffd7e04a6b680e35b12da"
+          "url": "https://edge.forgecdn.net/files/10265/789/WynnIris-1.3.0-1.21.11-fabric.jar",
+          "sha512": "d7b3547a31b888437964d62d5d22b284579478b5f696e6bd10e600b9841b751acc3f134d64364418f3c5cff27e4e0ca16ecab6a16fa7c91d1e1710e46aa1096f",
+          "sha1": "84f4d00187e32f553f1b8e3f47625f244094ebbf"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/wynniris"
@@ -3301,7 +3301,7 @@
     {
       "id": "wynnmod",
       "name": "WynnMod",
-      "version": "2.4.4",
+      "version": "2.4.5",
       "icon_url": "https://cdn.modrinth.com/data/5HxdoOjv/34d48c4a75848aff3d9e31fa475a2d7ed6c12119_96.webp",
       "category": "Wynncraft 擴充",
       "summary": "Wynncraft 功能擴充輔助模組。",
@@ -3316,17 +3316,17 @@
       "requires": [],
       "conflicts_with": [],
       "note": "",
-      "filename": "wynnmod-2.4.4.jar",
-      "url": "https://cdn.modrinth.com/data/5HxdoOjv/versions/OG8E6Cu8/wynnmod-2.4.4.jar",
-      "sha512": "945f33b70ce4c46a591088b98a46e40e8e4178017ecc6cfb2b56938cca44a0e6752d9b32abd3cb2ce63f726857ae2f8e4d06ae6055bc3d2b5aa14519eff64acd",
-      "sha1": "b0fccf2a50e7e23f6e387a7c10a639519ee5235c",
+      "filename": "wynnmod-2.4.5.jar",
+      "url": "https://cdn.modrinth.com/data/5HxdoOjv/versions/pPlOnjwv/wynnmod-2.4.5.jar",
+      "sha512": "cf5e5afca576c1d2f23b7e5a6f388654831ad90fad606e51d5750b300b8ac2a7cd2165f7f8bee1615a295d7fc0d018b0ffa2afe4621e46851f2c5d8456243798",
+      "sha1": "f24f294de85b4df5ac72de4c63d62d4898ea9761",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/5HxdoOjv/versions/OG8E6Cu8/wynnmod-2.4.4.jar",
-          "sha512": "945f33b70ce4c46a591088b98a46e40e8e4178017ecc6cfb2b56938cca44a0e6752d9b32abd3cb2ce63f726857ae2f8e4d06ae6055bc3d2b5aa14519eff64acd",
-          "sha1": "b0fccf2a50e7e23f6e387a7c10a639519ee5235c"
+          "url": "https://cdn.modrinth.com/data/5HxdoOjv/versions/pPlOnjwv/wynnmod-2.4.5.jar",
+          "sha512": "cf5e5afca576c1d2f23b7e5a6f388654831ad90fad606e51d5750b300b8ac2a7cd2165f7f8bee1615a295d7fc0d018b0ffa2afe4621e46851f2c5d8456243798",
+          "sha1": "f24f294de85b4df5ac72de4c63d62d4898ea9761"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/wynnmod"
@@ -3334,7 +3334,7 @@
     {
       "id": "wynnmounts",
       "name": "WynnMounts",
-      "version": "1.3.0_0",
+      "version": "1.3.1_0",
       "icon_url": "https://cdn.modrinth.com/data/v56fBRiH/387dc4f1a149df283bc3f096a2f67ef1474bc1a7_96.webp",
       "category": "Wynncraft 擴充",
       "summary": "強化 Wynncraft 坐騎相關的顯示與操作體驗。",
@@ -3349,23 +3349,23 @@
       "requires": [],
       "conflicts_with": [],
       "note": "",
-      "filename": "wynnmounts-1.3.0_0.jar",
-      "url": "https://cdn.modrinth.com/data/v56fBRiH/versions/bD2f1BKS/wynnmounts-1.3.0_0.jar",
-      "sha512": "253fd78abb8106c858531462882194fcc3cff3d7e0dde0ed5152eb671d780180be849ba3f0068903843156694e3b99ca4435b3bd3eaf2e779415c6c9fec85c93",
-      "sha1": "7b0c70369ef973d4e37ba26840ba61374a81104e",
+      "filename": "wynnmounts-1.3.1_0.jar",
+      "url": "https://cdn.modrinth.com/data/v56fBRiH/versions/pzYAXboc/wynnmounts-1.3.1_0.jar",
+      "sha512": "20dffcf79f4f4900b7514a0f25668326515cc7d26ab373e10ecac425f4131085b241713752d0e60545342872b3aaff175b94b4d64fc7387e43d8cd577b99ea18",
+      "sha1": "fdd7cab1e30fe07bade21b7543c38d3bffe43a6c",
       "source": "modrinth",
       "mirrors": [
         {
           "platform": "modrinth",
-          "url": "https://cdn.modrinth.com/data/v56fBRiH/versions/bD2f1BKS/wynnmounts-1.3.0_0.jar",
-          "sha512": "253fd78abb8106c858531462882194fcc3cff3d7e0dde0ed5152eb671d780180be849ba3f0068903843156694e3b99ca4435b3bd3eaf2e779415c6c9fec85c93",
-          "sha1": "7b0c70369ef973d4e37ba26840ba61374a81104e"
+          "url": "https://cdn.modrinth.com/data/v56fBRiH/versions/pzYAXboc/wynnmounts-1.3.1_0.jar",
+          "sha512": "20dffcf79f4f4900b7514a0f25668326515cc7d26ab373e10ecac425f4131085b241713752d0e60545342872b3aaff175b94b4d64fc7387e43d8cd577b99ea18",
+          "sha1": "fdd7cab1e30fe07bade21b7543c38d3bffe43a6c"
         },
         {
           "platform": "curseforge",
-          "url": "https://edge.forgecdn.net/files/9799/872/wynnmounts-1.3.0_0.jar",
-          "sha512": "253fd78abb8106c858531462882194fcc3cff3d7e0dde0ed5152eb671d780180be849ba3f0068903843156694e3b99ca4435b3bd3eaf2e779415c6c9fec85c93",
-          "sha1": "7b0c70369ef973d4e37ba26840ba61374a81104e"
+          "url": "https://edge.forgecdn.net/files/10410/57/wynnmounts-1.3.1_0.jar",
+          "sha512": "20dffcf79f4f4900b7514a0f25668326515cc7d26ab373e10ecac425f4131085b241713752d0e60545342872b3aaff175b94b4d64fc7387e43d8cd577b99ea18",
+          "sha1": "fdd7cab1e30fe07bade21b7543c38d3bffe43a6c"
         }
       ],
       "modrinth_url": "https://modrinth.com/mod/wynnmount"
