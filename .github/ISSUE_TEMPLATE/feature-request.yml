@@ -1,0 +1,33 @@
+name: '功能建議（啟動器 / wynn-esc）'
+description: '提出 Wynn client 啟動器或 wynn-esc 模組的新功能與改進建議'
+title: '[建議] '
+labels: ['enhancement']
+body:
+  - type: dropdown
+    id: target
+    attributes:
+      label: '建議對象'
+      description: '請選擇此項建議主要針對哪個項目'
+      options:
+        - 'Wynn client 啟動器'
+        - 'wynn-esc 模組'
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: '建議內容'
+      description: '請清楚描述希望新增或改進的功能'
+      placeholder: '請描述你的想法與期望效果...'
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: '使用情境（選填）'
+      description: '請分享在什麼情況下會用到這個功能，以及它能解決什麼問題'
+      placeholder: '例如：在 ... 情況下，希望能夠 ...'
+    validations:
+      required: false

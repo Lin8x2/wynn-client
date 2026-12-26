@@ -1,0 +1,57 @@
+name: '模組問題回報（wynn-esc）'
+description: '回報 wynn-esc 模組的介面顯示、功能異常或相容性問題（統一於此倉庫追蹤）'
+title: '[wynn-esc] '
+labels: ['wynn-esc', 'bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        說明：`wynn-esc` 模組原始碼維持私有，所有問題回報統一收進公開的 `wynn-client` 倉庫追蹤。貼上日誌或截圖前請先遮蔽個人隱私資訊。
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: 'wynn-esc 版本'
+      description: '請填寫目前使用的 wynn-esc 模組版本'
+      placeholder: '例如：1.1.0'
+    validations:
+      required: true
+
+  - type: input
+    id: mc-fabric-version
+    attributes:
+      label: 'Minecraft / Fabric 版本'
+      description: '請填寫遊戲與 Fabric Loader 版本'
+      placeholder: '例如：Minecraft 1.21.11 / Fabric 0.20.1'
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: '問題描述與發生畫面'
+      description: '請說明問題發生在哪個選單、畫面或操作情境，並可附上截圖'
+      placeholder: '請描述異常現象與發生的介面位置...'
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: '重現步驟'
+      description: '請依序列出如何重現這個問題'
+      placeholder: |
+        1. 進入遊戲並連線至伺服器
+        2. 按下 ESC 並操作 ...
+        3. 出現 ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: '附加日誌或截圖（選填）'
+      description: '可直接拖入 latest.log 或相關截圖，協助快速定位問題。上傳前請先遮蔽個人隱私資訊。'
+      placeholder: '將 latest.log 或截圖拖放至此處...'
+    validations:
+      required: false

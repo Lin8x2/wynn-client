@@ -1,28 +1,28 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Wynn Client",
+  "productName": "Wynn client",
   "version": "0.1.0",
   "identifier": "com.raylin.wynn-client-launcher",
   "build": {
     "frontendDist": "../src"
   },
   "app": {
-  "withGlobalTauri": true,
-  "windows": [
-    {
-      "title": "Wynn Client",
-      "width": 1080,
-      "height": 680,
-      "minWidth": 940,
-      "minHeight": 600,
-      "center": true,
-      "dragDropEnabled": false
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Wynn client",
+        "width": 1080,
+        "height": 680,
+        "minWidth": 940,
+        "minHeight": 600,
+        "center": true,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": null
     }
-  ],
-  "security": {
-    "csp": null
-  }
-},
+  },
   "bundle": {
     "active": true,
     "targets": "all",
@@ -32,6 +32,11 @@
       "icons/128x128@2x.png",
       "icons/icon.icns",
       "icons/icon.ico"
-    ]
+    ],
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/icon.ico"
+      }
+    }
   }
 }

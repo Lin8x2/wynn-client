@@ -12,8 +12,15 @@ use tokio::io::{AsyncReadExt, AsyncWriteExt};
 use tokio::net::TcpListener;
 use tokio::sync::oneshot;
 
-/// 換成你已通過 Mojang 審核的 Azure 應用程式 Client ID
-const AZURE_CLIENT_ID: &str = "658e4ce8-ac66-46fa-919e-c23296dd4c10";
+/// 於編譯期透過環境變數 AZURE_CLIENT_ID 注入已通過 Mojang 審核的 Azure 應用程式 Client ID
+const AZURE_CLIENT_ID: Option<&str> = option_env!("AZURE_CLIENT_ID");
+
+fn azure_client_id() -> Result<&'static str> {
+    match AZURE_CLIENT_ID.map(str::trim) {
+        Some(id) if !id.is_empty() && id != "PASTE_YOUR_AZURE_CLIENT_ID_HERE" => Ok(id),
+        _ => bail!("尚未設定 Azure Client ID，請自行設定 AZURE_CLIENT_ID 環境變數後重新建置"),
+    }
+}
 
 const MS_AUTH_URL: &str = "https://login.microsoftonline.com/consumers/oauth2/v2.0/authorize";
 const MS_TOKEN_URL: &str = "https://login.microsoftonline.com/consumers/oauth2/v2.0/token";
@@ -131,9 +138,7 @@ pub async fn login_interactive(
     app: &AppHandle,
     cancel_rx: oneshot::Receiver<()>,
 ) -> Result<MinecraftSession>{
-    if AZURE_CLIENT_ID == "PASTE_YOUR_AZURE_CLIENT_ID_HERE" {
-        bail!("尚未在 src-tauri/src/auth.rs 填入 Azure Client ID");
-    }
+    let client_id = azure_client_id()?;
 
     let listener = TcpListener::bind("127.0.0.1:0")
         .await
@@ -148,7 +153,7 @@ pub async fn login_interactive(
     let mut auth_url = Url::parse(MS_AUTH_URL)?;
     auth_url
         .query_pairs_mut()
-        .append_pair("client_id", AZURE_CLIENT_ID)
+        .append_pair("client_id", client_id)
         .append_pair("response_type", "code")
         .append_pair("redirect_uri", &redirect_uri)
         .append_pair("response_mode", "query")
@@ -174,7 +179,7 @@ let code = tokio::select! {
     let ms_token: MsTokenResponse = client
         .post(MS_TOKEN_URL)
         .form(&[
-            ("client_id", AZURE_CLIENT_ID),
+            ("client_id", client_id),
             ("grant_type", "authorization_code"),
             ("code", code.as_str()),
             ("redirect_uri", redirect_uri.as_str()),
@@ -197,9 +202,9 @@ let code = tokio::select! {
 
 /// 啟動時靜默續期：讀取 Windows 認證管理員內的 refresh_token
 pub async fn try_silent_login() -> Result<Option<MinecraftSession>> {
-    if AZURE_CLIENT_ID == "PASTE_YOUR_AZURE_CLIENT_ID_HERE" {
+    let Ok(client_id) = azure_client_id() else {
         return Ok(None);
-    }
+    };
     let Some(refresh_token) = load_refresh_token() else {
         return Ok(None);
     };
@@ -208,7 +213,7 @@ pub async fn try_silent_login() -> Result<Option<MinecraftSession>> {
     let resp = client
         .post(MS_TOKEN_URL)
         .form(&[
-            ("client_id", AZURE_CLIENT_ID),
+            ("client_id", client_id),
             ("grant_type", "refresh_token"),
             ("refresh_token", refresh_token.as_str()),
             ("scope", OAUTH_SCOPE),

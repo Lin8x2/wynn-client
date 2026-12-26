@@ -1,0 +1,60 @@
+name: '啟動器問題回報（Wynn client）'
+description: '回報 Wynn client 啟動器的下載、登入、啟動、設定或介面異常'
+title: '[啟動器] '
+labels: ['launcher', 'bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝回報！提交前請先確認已更新至最新版本，並在貼上日誌或截圖前遮蔽帳號名稱、個人路徑或其他隱私資訊。
+
+  - type: input
+    id: launcher-version
+    attributes:
+      label: '啟動器版本'
+      description: '請填寫目前使用的 Wynn client 版本號'
+      placeholder: '例如：v0.1.0'
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows-version
+    attributes:
+      label: 'Windows 版本'
+      description: '請選擇你的作業系統版本'
+      options:
+        - 'Windows 11 (64-bit)'
+        - 'Windows 10 (64-bit)'
+        - '其他版本'
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: '問題描述'
+      description: '請說明發生了什麼問題、預期行為是什麼，以及是否有錯誤訊息'
+      placeholder: '請簡述遇到的問題與顯示的提示訊息...'
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: '重現步驟'
+      description: '請依序列出如何重現這個問題'
+      placeholder: |
+        1. 開啟 Wynn client
+        2. 點擊 ...
+        3. 出現 ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: '附加日誌（選填）'
+      description: '可直接拖入 %APPDATA%\WynnClientLauncher\instance\logs\launcher-latest.log 或貼上關鍵錯誤段落。上傳前請先遮蔽個人隱私資訊。'
+      placeholder: '將日誌檔案拖放至此處，或貼上錯誤訊息...'
+    validations:
+      required: false

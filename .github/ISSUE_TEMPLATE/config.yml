@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+# 未來若要新增 Discord 或 Google 表單等免 GitHub 帳號回報管道，可取消下方註解並填入實際網址：
+# contact_links:
+#   - name: 'Discord 社群回報'
+#     url: 'https://discord.gg/你的邀請碼'
+#     about: '沒有 GitHub 帳號也可以到 Discord 頻道回報問題與詢問安裝教學'
+#   - name: 'Google 表單回報'
+#     url: 'https://forms.gle/你的表單代碼'
+#     about: '匿名或免登入填寫問題回報表單'
