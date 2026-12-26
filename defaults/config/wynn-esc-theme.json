@@ -1,0 +1,82 @@
+{
+  "targetMediaProcess": "Spotify.exe",
+  "externalMediaVolume": 0.8,
+  "stylePreset": 0,
+  "accentHue": 0.45,
+  "themeHue": 200.0,
+  "themeSaturation": 55.0,
+  "themeLightness": 65.0,
+  "escUiScale": 2.0,
+  "secondaryFollowPrimary": false,
+  "secondaryHue": 222.0,
+  "secondarySaturation": 48.0,
+  "secondaryLightness": 70.0,
+  "glassOpacity": 0.68,
+  "backgroundOpacity": 0.28,
+  "panelBgLightness": 11.0,
+  "panelHue": 218.0,
+  "panelSaturation": 22.0,
+  "panelLightness": 11.0,
+  "textColorAuto": true,
+  "textHue": 214.0,
+  "textSaturation": 22.0,
+  "textLightness": 95.0,
+  "backgroundStyle": 4,
+  "centerTileStyle": 0,
+  "gradientIntensity": 0.28,
+  "borderGlow": 0.45,
+  "ambientStrength": 0.45,
+  "ambientIntensity": 0.45,
+  "leftPinned": false,
+  "uiSoundClick": true,
+  "uiSoundHover": true,
+  "uiSoundVolume": 0.55,
+  "rgbEasterEgg": false,
+  "dialogueSkipDefaultOffApplied": true,
+  "wynntilsDefaultOnApplied": true,
+  "leftColumns": 1,
+  "leftButtonHeight": 24,
+  "leftShowCommandText": false,
+  "customCommands": [
+    {
+      "label": "回大廳",
+      "command": "/hub",
+      "accentRgb": -1
+    },
+    {
+      "label": "切換職業",
+      "command": "/class",
+      "accentRgb": -1
+    },
+    {
+      "label": "重置位置",
+      "command": "/kill",
+      "accentRgb": -1
+    },
+    {
+      "label": "建立隊伍",
+      "command": "/party create",
+      "accentRgb": -1
+    },
+    {
+      "label": "解散隊伍",
+      "command": "/party disband",
+      "accentRgb": -1
+    },
+    {
+      "label": "離開隊伍",
+      "command": "/party leave",
+      "accentRgb": -1
+    }
+  ],
+  "rightPinned": false,
+  "rightWidth": 256,
+  "activeVisualizerProfileId": "preset_top_bottom",
+  "customVisualizerProfiles": [],
+  "visualizerStyle": 1,
+  "visualizerSensitivity": 1.2,
+  "visualizerSpeed": 0.45,
+  "visualizerOpacity": 0.85,
+  "visualizerPosX": 0.5,
+  "visualizerPosY": 0.5
+}

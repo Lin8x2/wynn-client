@@ -1,0 +1,16 @@
+{
+  "thirdPersonMode": "VANILLA",
+  "freeCameraDistance": 4.0,
+  "freeCameraTurnSpeed": 30.0,
+  "freeCameraAimTicks": 20,
+  "actionDistance": 4.0,
+  "actionShoulder": "RIGHT",
+  "actionShoulderOffset": 0.75,
+  "actionHeightOffset": 0.2,
+  "actionVerticalSmoothingMs": 0,
+  "actionShowCrosshair": true,
+  "actionHidePlayerWhenClose": true,
+  "actionRelaxedExploring": true,
+  "actionCombatSeconds": 5.0,
+  "actionTurnSpeed": 30.0
+}

@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "tier": "PARTY",
+  "consentVersion": 1,
+  "everyoneWarningAccepted": false,
+  "blockAlsoIgnores": true,
+  "guildChannel": false,
+  "guildWarningAccepted": false,
+  "dnd": false,
+  "sounds": true,
+  "hud": true
+}

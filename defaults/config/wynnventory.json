@@ -1,0 +1,49 @@
+{
+  "tooltipSettings" : {
+    "showTooltips" : true,
+    "showBoxedItemTooltips" : true,
+    "anchorTooltips" : true,
+    "showPriceFluctuation" : true,
+    "separateUnidSettings" : false,
+    "displayFormat" : "FORMATTED",
+    "priceDetailLevel" : "STANDARD",
+    "showMaxPrice" : false,
+    "showUnidentifiedMaxPrice" : false,
+    "showMinPrice" : true,
+    "showUnidentifiedMinPrice" : true,
+    "showAveragePrice" : false,
+    "showAverage80Price" : false,
+    "showUnidAveragePrice" : false,
+    "showUnidAverage80Price" : false,
+    "showMedian" : false,
+    "showMovingMedian" : true,
+    "showUnidMedian" : false,
+    "showUnidMovingMedian" : true
+  },
+  "pricePredictionSettings" : {
+    "showPricePrediction" : true,
+    "showContributingFactors" : false
+  },
+  "priceHighlightSettings" : {
+    "showColors" : false,
+    "colorMinPrice" : 4096,
+    "highlightColor" : 65484
+  },
+  "favouriteNotifierSettings" : {
+    "enableNotifier" : true,
+    "maxToasts" : 5,
+    "mythicsOnly" : false
+  },
+  "rewardScreenSettings" : {
+    "layoutMode" : "DEFAULT",
+    "showMythic" : true,
+    "showFabled" : true,
+    "showLegendary" : true,
+    "showRare" : true,
+    "showUnique" : true,
+    "showCommon" : true,
+    "showSet" : true,
+    "showUnusable" : true,
+    "maxPoolsPerPage" : 10
+  }
+}

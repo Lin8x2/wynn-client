@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wynn Client</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- 全版背景舞台：預設程序化奇幻風景 + 上傳 F2 截圖幻燈片（慢速縮放 Ken Burns） -->
+  <div class="bg-stage" id="bgStage" aria-hidden="true">
+    <canvas id="bgCanvas"></canvas>
+    <div class="bg-slide" id="bgSlideA"></div>
+    <div class="bg-slide" id="bgSlideB"></div>
+    <div class="bg-scrim"></div>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <!-- 拖曳圖片覆蓋層 -->
+  <div class="drop-overlay hidden" id="dropOverlay">
+    <div class="drop-overlay-box">
+      <div class="drop-overlay-title">放開以加入背景截圖</div>
+      <div class="drop-overlay-sub">支援多張 PNG / JPG / WebP（建議 16:9 的 Wynncraft F2 光影截圖）</div>
+    </div>
+  </div>
+
+  <div class="app-shell" id="appShell" data-nav="left" data-dock="bottom-right">
+    <!-- 懸浮毛玻璃導覽列（可於「外觀與背景」切換左側／頂部） -->
+    <aside class="nav-shell">
+      <div class="brand">
+        <div class="brand-mark">W</div>
+        <div class="brand-text">
+          <div class="brand-name">Wynn Client</div>
+          <div class="brand-sub" id="sidebarPackVer">MC 1.21.11 · Fabric</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-btn active" data-page="home">
+          <span class="nav-dot"></span>
+          <span>首頁</span>
+        </button>
+        <button class="nav-btn" data-page="mods">
+          <span class="nav-dot"></span>
+          <span>模組列表</span>
+          <span class="nav-badge hidden" id="pendingBadge">0</span>
+        </button>
+        <button class="nav-btn" data-page="settings">
+          <span class="nav-dot"></span>
+          <span>效能與設定</span>
+        </button>
+      </nav>
+
+      <div class="nav-footer">
+        <button class="btn btn-ghost btn-sm btn-appearance" id="btnToggleAppearance">
+          外觀與背景
+        </button>
+        <div class="tier-chip" id="sidebarTierChip">偵測硬體中...</div>
+        <div class="source-note" id="manifestSourceLabel">清單讀取中</div>
+      </div>
+    </aside>
+
+    <!-- 主內容區 -->
+    <main class="main-area">
+      <!-- 頁 1：HMCL 風格全版背景首頁 -->
+      <section class="page page-home active" id="page-home">
+        <div class="home-headline">
+          <div class="eyebrow">WYNN CLIENT · 自動硬體適配</div>
+          <h1>點一下，直接進入 Wynncraft</h1>
+          <p class="hero-desc" id="heroDesc">
+            自動偵測電腦效能、內建免安裝 Java 21，並同步最適合你的模組組合。
+          </p>
+          <div class="hw-float-pill">
+            <span class="hw-pill-tier" id="homeTierLabel">偵測中</span>
+            <span class="hw-pill-sep">·</span>
+            <span class="hw-pill-spec" id="homeHwSpec">—</span>
+          </div>
+        </div>
+
+        <!-- HMCL 風格浮動主操作面板 -->
+        <div class="launch-dock">
+          <div id="homeLoggedOut" class="dock-logged-out">
+            <div class="status-hint">
+              使用持有 <strong>Minecraft: Java Edition</strong> 的 Microsoft 帳號登入（憑證安全存於 Windows 認證管理員）。
+            </div>
+            <div class="dock-btn-group">
+              <button class="btn btn-ghost btn-lg hidden" id="btnCancelLogin">取消登入</button>
+              <button class="btn btn-primary btn-lg" id="btnLogin">
+                使用 Microsoft 帳號登入
+              </button>
+            </div>
+          </div>
+
+          <div id="homeLoggedIn" class="hidden">
+            <div class="account-bar">
+              <div class="account-info">
+                <div class="avatar-wrap">
+                  <img id="accountAvatar" alt="" />
+                  <span id="accountInitial">W</span>
+                </div>
+                <div class="account-text">
+                  <div class="account-name" id="accountName">—</div>
+                  <div class="account-sub" id="accountSub">已驗證正版帳號</div>
+                </div>
+              </div>
+              <button class="btn btn-primary btn-lg btn-play" id="btnPlay">開始遊玩</button>
+            </div>
+
+            <div class="pending-banner hidden" id="homePendingBanner">
+              <span id="homePendingText">已變更模組設定，按下「開始遊玩」時會自動套用。</span>
+              <button class="btn btn-ghost btn-sm" id="btnGoMods">檢視列表</button>
+            </div>
+          </div>
+
+          <!-- 精簡狀態列 -->
+          <div class="dock-stats">
+            <div class="dock-stat">
+              <span>核心必裝</span>
+              <strong id="statCoreCount">—</strong>
+            </div>
+            <div class="dock-stat">
+              <span>已開選用</span>
+              <strong id="statOptCount">—</strong>
+            </div>
+            <div class="dock-stat">
+              <span>記憶體</span>
+              <strong id="statRam">—</strong>
+            </div>
+            <div class="dock-stat dock-stat-server">
+              <span>伺服器</span>
+              <strong id="statServer">play.wynncraft.com</strong>
+            </div>
+          </div>
+
+          <!-- 統一進度條 -->
+          <div class="progress-wrap hidden" id="progressWrap">
+            <div class="progress-head">
+              <span id="progressMessage">準備中...</span>
+              <span id="progressPct">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <!-- 錯誤 / 警告提示 -->
+          <div class="notice notice-warn hidden" id="homeNotice"></div>
+          <div class="notice-actions hidden" id="homeLogRow">
+            <button class="btn btn-ghost btn-sm" id="btnOpenLogFromHome">開啟啟動日誌</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 頁 2：模組列表（玻璃浮層） -->
+      <section class="page glass-page" id="page-mods">
+        <div class="page-head">
+          <div>
+            <h2>模組列表</h2>
+            <p class="page-sub">滑鼠移至任意模組即可查看簡介；標示「必裝」的模組無法取消，選用模組變更後回首頁按開始遊玩會自動同步。</p>
+          </div>
+          <div class="mods-controls">
+            <input type="search" id="modSearch" class="input" placeholder="搜尋模組名稱或用途..." />
+            <select id="modStateFilter" class="select">
+              <option value="all">全部狀態</option>
+              <option value="required">必裝模組</option>
+              <option value="enabled">已啟用（含必裝）</option>
+              <option value="disabled">未啟用</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="mods-split">
+          <div class="mod-table-wrap">
+            <div class="mod-table-head">
+              <span class="col-center">啟用</span>
+              <span class="col-center">圖示</span>
+              <button type="button" class="col-sort" data-sort="name">名稱 <span class="sort-arrow" id="sortArrow-name"></span></button>
+              <button type="button" class="col-sort" data-sort="version">版本 <span class="sort-arrow" id="sortArrow-version"></span></button>
+              <button type="button" class="col-sort" data-sort="source">託管平台 <span class="sort-arrow" id="sortArrow-source"></span></button>
+            </div>
+            <div class="mod-table-body" id="modsList"></div>
+          </div>
+          <div class="mod-inspector" id="modInspector">
+            <div class="inspector-empty">將滑鼠移到左側任意模組上，即可查看完整簡介與注意事項。</div>
+          </div>
+        </div>
+
+        <div class="floating-bar hidden" id="modsFloatingBar">
+          <span id="modsFloatingText">已變更 0 項模組 — 回首頁按「開始遊玩」時自動套用</span>
+          <div class="floating-actions">
+            <button class="btn btn-ghost btn-sm" id="btnRevertMods">還原預設</button>
+            <button class="btn btn-primary btn-sm" id="btnBackToHome">返回首頁遊玩</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 頁 3：效能與設定（玻璃浮層） -->
+      <section class="page glass-page" id="page-settings">
+        <div class="page-head">
+          <div>
+            <h2>效能與設定</h2>
+            <p class="page-sub">檢視硬體偵測結果、調整效能等級與記憶體上限，或執行檔案修復。</p>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="btnOpenAppearanceFromSettings">
+            調整外觀與背景
+          </button>
+        </div>
+
+        <div class="settings-grid">
+          <div class="card">
+            <div class="card-title">硬體偵測摘要</div>
+            <div class="spec-list" id="settingsSpecList"></div>
+            <div class="reason-box" id="settingsReason"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">效能預設等級</div>
+            <div class="tier-cards" id="tierCards"></div>
+            <button class="btn btn-ghost btn-sm" id="btnUseAutoTier" style="margin-top: 10px">
+              恢復依電腦自動推薦
+            </button>
+          </div>
+
+          <div class="card">
+            <div class="card-title">記憶體與啟動行為</div>
+            <div class="slider-row">
+              <div class="slider-head">
+                <span>最大記憶體（-Xmx）</span>
+                <strong id="ramSliderVal">6 GB</strong>
+              </div>
+              <input type="range" id="ramSlider" min="4096" max="12288" step="512" />
+              <div class="slider-foot">
+                <span id="ramAutoHint">建議：6 GB</span>
+                <button class="btn-link" id="btnResetRam">重設為自動</button>
+              </div>
+            </div>
+
+            <label class="switch-row">
+              <div>
+                <div class="switch-title">啟動後自動加入 Wynncraft</div>
+                <div class="switch-sub">透過 --quickPlayMultiplayer 直接進入 play.wynncraft.com</div>
+              </div>
+              <input type="checkbox" id="chkAutoJoin" class="toggle" />
+            </label>
+          </div>
+
+          <div class="card">
+            <div class="card-title">維護與帳號</div>
+            <div class="util-grid">
+              <button class="btn btn-ghost" data-folder="instance">開啟遊戲資料夾</button>
+              <button class="btn btn-ghost" data-folder="mods">開啟 mods 資料夾</button>
+              <button class="btn btn-ghost" data-folder="logs">開啟日誌資料夾</button>
+              <button class="btn btn-ghost" id="btnRefreshManifest">重新讀取清單</button>
+              <button class="btn btn-ghost" id="btnApplyDefaults">套用預設按鍵與設定</button>
+              <button class="btn btn-ghost" id="btnRepair">修復／校驗所有檔案</button>
+              <button class="btn btn-danger" id="btnLogout">登出 Microsoft 帳號</button>
+            </div>
+            <div class="notice hidden" id="settingsNotice" style="margin-top: 12px"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 即時外觀與背景滑出面板（不需切頁即可邊看背景邊調） -->
+  <aside class="appearance-drawer hidden" id="appearanceDrawer" aria-label="外觀與背景設定">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title">外觀與背景</div>
+        <div class="drawer-sub">設定會自動保存在這台電腦</div>
+      </div>
+      <button class="btn btn-ghost btn-sm" id="btnCloseAppearance">完成</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="drawer-section">
+        <div class="drawer-label">背景截圖（支援 F2 光影截圖輪播）</div>
+        <div class="bg-actions">
+          <input type="file" id="bgFileInput" accept="image/png,image/jpeg,image/webp" multiple class="hidden" />
+          <button class="btn btn-primary btn-sm" id="btnUploadBg">上傳圖片</button>
+          <button class="btn btn-ghost btn-sm" id="btnClearBg">恢復預設風景</button>
+        </div>
+        <div class="bg-thumbs" id="bgThumbs"></div>
+        <div class="drawer-hint">支援同時選取多張圖片（存於 IndexedDB，不會像 localStorage 容易爆容量）。</div>
+
+        <label class="drawer-switch">
+          <span>慢速縮放動態效果（Ken Burns）</span>
+          <input type="checkbox" id="chkBgZoom" class="toggle" />
+        </label>
+        <div class="drawer-slider">
+          <div class="slider-head">
+            <span>幻燈片輪播間隔</span>
+            <strong id="valSlideSec">10 秒</strong>
+          </div>
+          <input type="range" id="rngSlideSec" min="5" max="30" step="1" value="10" />
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <div class="drawer-label">版面位置</div>
+        <div class="seg-row" id="segNavPos">
+          <button class="seg-btn active" data-nav="left">左側導覽</button>
+          <button class="seg-btn" data-nav="top">頂部導覽</button>
+        </div>
+        <div class="seg-row" id="segDockPos" style="margin-top:8px">
+          <button class="seg-btn" data-dock="bottom-left">左下操作</button>
+          <button class="seg-btn" data-dock="center">置中操作</button>
+          <button class="seg-btn active" data-dock="bottom-right">右下操作</button>
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <div class="drawer-label">毛玻璃與遮罩</div>
+        <div class="drawer-slider">
+          <div class="slider-head">
+            <span>面板透明度</span>
+            <strong id="valGlassOpacity">72%</strong>
+          </div>
+          <input type="range" id="rngGlassOpacity" min="35" max="95" step="1" value="72" />
+        </div>
+        <div class="drawer-slider">
+          <div class="slider-head">
+            <span>毛玻璃模糊強度</span>
+            <strong id="valGlassBlur">16 px</strong>
+          </div>
+          <input type="range" id="rngGlassBlur" min="0" max="28" step="1" value="16" />
+        </div>
+        <div class="drawer-slider">
+          <div class="slider-head">
+            <span>背景暗化遮罩</span>
+            <strong id="valBgDim">34%</strong>
+          </div>
+          <input type="range" id="rngBgDim" min="0" max="75" step="1" value="34" />
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <div class="drawer-label">主題強調色</div>
+        <div class="swatch-row">
+          <button class="swatch" data-color="#38bdf8" style="background:#38bdf8" title="柔霧青藍"></button>
+          <button class="swatch" data-color="#22d3ee" style="background:#22d3ee" title="海晶青"></button>
+          <button class="swatch" data-color="#34d399" style="background:#34d399" title="翡翠綠"></button>
+          <button class="swatch" data-color="#a78bfa" style="background:#a78bfa" title="暮紫"></button>
+          <button class="swatch" data-color="#fbbf24" style="background:#fbbf24" title="晨曦金"></button>
+          <input type="color" id="accentPicker" value="#38bdf8" class="color-picker" title="自訂顏色" />
+        </div>
+      </div>
+
+      <div class="drawer-section">
+        <div class="drawer-label">版面設定 JSON（可與預覽版互通）</div>
+        <textarea id="layoutJsonBox" class="json-box" rows="3" placeholder="可貼上預覽版複製的 JSON 後點「套用 JSON」..."></textarea>
+        <div class="bg-actions" style="margin-top:8px">
+          <button class="btn btn-ghost btn-sm" id="btnApplyJson">套用 JSON</button>
+          <button class="btn btn-ghost btn-sm" id="btnCopyJson">複製目前 JSON</button>
+          <button class="btn btn-ghost btn-sm" id="btnResetTheme">重設預設</button>
+        </div>
+        <div class="drawer-hint" id="themeStatus"></div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="./main.js"></script>
+</body>
+</html>
